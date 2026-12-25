@@ -1,0 +1,43 @@
+{
+  "name": "@fjell/store-codec",
+  "version": "0.1.0",
+  "description": "Encode full Fjell Items for storage with typed keys, checked parents and isolated namespaces.",
+  "license": "Apache-2.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fjellgrunn/store-codec.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "docs",
+    "fixtures",
+    "examples",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "example": "node examples/demo.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.20.8"
+  },
+  "dependencies": {
+    "@fjell/schema": "https://codeload.github.com/fjellgrunn/schema/tar.gz/b73c7a57dffb9bb2b226257810a33ebb00d64fea"
+  }
+}
