@@ -1,10 +1,24 @@
-[![Fjell · TypeScript · Store Codec](docs/cover.jpg)](https://getfjell.com/)
+# @fjell/store-codec · TypeScript
 
-# Fjell Store Codec for TypeScript
+Encodes an Item for storage and checks the scope, domain version, key and body when decoding it. The same format is available in three languages.
 
-**Can another runtime read precisely the record I wrote?** Two teams can use registration zero in the same season. Store Codec keeps the ID type, both parents and the authorized scope in the address, and checks that the body still belongs there.
+[Source release 0.1.0](https://github.com/fjellgrunn/store-codec/tree/f4b1dc0dd37ba43a83d54050ba8f23cd6aeb9168) · [Tests](tests) · [Integration checks](docs/playbooks.md)
 
-[Runnable example](examples/demo.mjs) · [Agent instructions](AGENTS.md) · [Playbooks](docs/playbooks.md) · [Fjell field guide](https://getfjell.com/)
+## Encode and verify an Item
+
+Encode entry `0` under account `A`. Decode it in the same scope and confirm the ID type, parent order and value survive. Repeat under account `B` and require a different address. Refuse an encoded body whose key differs from the requested key.
+
+**Public API** · `StoreCodec`, `Packet`, `label`
+
+## Install in an application
+
+Use Node.js 22.14+ or 24 with npm. Install this source archive in your application and commit the lockfile.
+
+```sh
+npm install --save-exact @fjell/store-codec@https://codeload.github.com/fjellgrunn/store-codec/tar.gz/f4b1dc0dd37ba43a83d54050ba8f23cd6aeb9168
+```
+
+[API reference](https://getfjell.com/store-codec.html?language=typescript) · [Diagram](https://getfjell.com/diagrams.html?language=typescript#flow-store-codec) · [Dependencies](https://getfjell.com/architecture.html?language=typescript#part-store-codec)
 
 ## Run the example
 

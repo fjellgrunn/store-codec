@@ -2,7 +2,7 @@
 
 ## Choose the boundary
 
-Can another runtime read precisely the record I wrote? Two teams can use registration zero in the same season. Store Codec keeps the ID type, both parents and the authorized scope in the address, and checks that the body still belongs there.
+Encodes an Item for storage and checks the scope, domain version, key and body when decoding it. The same format is available in three languages.
 
 For an ordinary local table, a primary key and a database constraint may suffice. For projections, use Fjell Schema. For arbitrary JSON, hydrated graphs, fractional numbers or transparent migration of legacy layouts, choose a different format.
 
